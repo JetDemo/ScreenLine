@@ -1,69 +1,97 @@
-# Prerequisites
-*.d
+#BG57IV3 by JetZux Ltd.
+#debug & release
+[Dd]ebug*/
+!**/3rd/**/[Dd]ebug*/
+[Rr]elease*/
+!**/3rd/**/[Rr]elease*/
 
-# Compiled Object files
-*.slo
-*.lo
+# Object files
 *.o
+*.ko
 *.obj
+*.elf
 
 # Precompiled Headers
 *.gch
 *.pch
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
+# Libraries
+#*.lib
+#lib
+#*.a
 *.la
-*.a
-*.lib
+*.lai
+*.lo
+*.slo
+
+# Shared objects (inc. Windows DLLs)
+#*.dll
+*.so
+*.so.*
+*.dylib
 
 # Executables
-*.exe
+#*.exe
 *.out
 *.app
+*.i*86
+*.x86_64
+*.hex
 
-# Build directories
-build/
-Build/
-build-*/
-
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
-
-# Temporary files
+# vc
+*.aps
+*.exp
+*.user
+*.ncb
+*.ilk
+*.obj
+*.pdb
+*.suo
+*.htm
+*.idb
+#*.manifest
+*.res
+*.dep
+*.user
+*.plg
+*.opt
+*.bsc
+*.clw
 *.tmp
-*.log
+*.sbr
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.VC.db-wal
+*.VC.db-shm
+ver.dat
+
 *.bak
-*.swp
 
-# vcpkg
-vcpkg_installed/
+*.psess
+*.vsp
+#*.log
+*.err
+*.wrn
+*.i
+*.vspscc
+*.ipch
+*.cache
+*.tlog
+*.lastbuildstate
+*.ilk
 
-# debug information files
-*.dwo
+ipch
 
-# test output & cache
-Testing/
-.cache/
+# cmake
+CMakeCache.txt
+CMakeFiles/*
+#Makefile
+#cmake*
+
+# special
+*.pid
+netstackdump*
+
+**/logs/
